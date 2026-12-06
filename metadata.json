@@ -1,0 +1,6 @@
+{
+  "name": "ConsumeLess",
+  "description": "Menos consumo, más posibilidades. Armario digital inteligente, generador de outfits, evaluador de compras y lista de espera consciente.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
